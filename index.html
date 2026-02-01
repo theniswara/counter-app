@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTEM.COUNTER</title>
+    <!-- Google Fonts: Press Start 2P (Pixel Font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+    <div class="terminal-container">
+        <div class="header-bar">
+            <span>> SYSTEM.COUNTER_V2.0</span>
+            <span class="blinking-cursor">_</span>
+        </div>
+
+        <div class="main-display">
+            <h1>PEOPLE_ENTERED:</h1>
+            <h2 id="count-el">0</h2>
+        </div>
+
+        <div class="controls">
+            <button id="increment-btn" onclick="increment()">[ + INCREMENT ]</button>
+            <button id="save-btn" onclick="save()">[ > SAVE_DATA ]</button>
+        </div>
+
+        <div class="log-section">
+            <p>LOG_ENTRIES:</p>
+            <ul id="log-list">
+                <!-- Log items will appear here -->
+            </ul>
+        </div>
+
+        <div class="footer-bar">
+            <span>STATUS: ONLINE</span>
+            <span>MEM: OK</span>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
